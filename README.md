@@ -6,4 +6,4 @@ I'm Omar, a business student learning to code from scratch. On this repository I
 
 Starting from zero too? Build along with me.
 
-[Post 1](file01-why)
+[Post 1](01-why.md)
