@@ -8,4 +8,4 @@ Starting from zero too? Build along with me.
 
 [Post 1](01-why.md)
 
-[Post 2](02-test.md)
+
