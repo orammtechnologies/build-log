@@ -7,3 +7,5 @@ I'm Omar, a business student learning to code from scratch. On this repository I
 Starting from zero too? Build along with me.
 
 [Post 1](01-why.md)
+
+[Post 2](02-test.md)
